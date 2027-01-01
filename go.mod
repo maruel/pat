@@ -1,6 +1,6 @@
 module github.com/maruel/pat
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/mattn/go-colorable v0.1.13
@@ -12,5 +12,5 @@ require (
 require (
 	github.com/google/safehtml v0.1.0 // indirect
 	golang.org/x/sys v0.8.0 // indirect
-	golang.org/x/text v0.9.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
